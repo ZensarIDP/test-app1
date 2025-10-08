@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-app1
+  description: Test
+  annotations:
+    github.com/project-slug: ZensarIDP/test-app1
+    github.com/workflows: ci.yml
+    backstage.io/environments: 'dev,staging,prod'
+  tags:
+    - nodejs
+    - microservice
+    - cloud-run
+    - multi-environment
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/developers
+  system: test-app1-system
